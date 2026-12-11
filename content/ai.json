@@ -300,7 +300,7 @@
       "title": "GPT-6.1 Terra",
       "kind": "model",
       "weight": 1,
-      "summary": "The mid-tier GPT-6 model gets its point release, a month after GPT-6.1 Sol narrowed the gap to Astra at a fraction of the price.",
+      "summary": "Point release of the mid-tier GPT-6 model, available in the API, ChatGPT Work and Codex.",
       "source": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "model": {
         "openWeights": false
@@ -313,12 +313,12 @@
       "title": "GPT-6.2 Astra and Sol",
       "kind": "model",
       "weight": 1,
-      "summary": "Point releases of the flagship and its cheaper sibling, both taking text and images. Arrived eight days after Fable 5.2 took the top of the independent leaderboards.",
+      "summary": "Point releases of the flagship and its cheaper sibling. Both take text and images and return text, through the Responses and Chat Completions APIs.",
       "source": "https://help.openai.com/en/articles/9624314-model-release-notes",
       "model": {
         "modality": [
           "text",
-          "image"
+          "vision"
         ],
         "openWeights": false
       }
@@ -561,7 +561,7 @@
       "title": "Claude Fable 5.2 and Mythos 5.2",
       "kind": "model",
       "weight": 1,
-      "summary": "The same model shipped twice again: Fable with cyber and bio safeguards for everyone, Mythos for vetted organisations. Up to 30% faster than 5.1 and the first Fable to cut its list price, by a fifth.",
+      "summary": "The same model shipped twice again: Fable with cyber and biology safeguards for everyone, Mythos for vetted organisations. Better at coding, reasoning and vision, and up to 30% faster than 5.1.",
       "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "model": {
         "openWeights": false
@@ -574,8 +574,8 @@
       "title": "Anthropic goes public",
       "kind": "funding",
       "weight": 3,
-      "summary": "Listed on Nasdaq as ANT after raising $81.3bn at $83 a share, the largest IPO on record, ahead of SpaceX in June. Opened 34% up and closed the first day 17% above the offer price.",
-      "source": "https://www.aljazeera.com/economy/2026/11/19/anthropic-starts-trading-in-the-us-after-blockbuster-ipo"
+      "summary": "Listed on Nasdaq as ANT at $83 a share. With the underwriters' option the offering raised about $93.5bn, and a concurrent $26bn placement brought in AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC.",
+      "source": "https://www.anthropic.com/news/ipo-close"
     },
     {
       "id": "dm-founded",
@@ -745,8 +745,8 @@
       "title": "Gemini 4 Carbon",
       "kind": "model",
       "weight": 2,
-      "summary": "Google's strongest model, four weeks after Argon. Went first to cyber defenders through the Fairwind Program, then to everyone on 10 November at Argon's price.",
-      "source": "https://9to5google.com/2026/10/28/gemini-4-carbon/",
+      "summary": "Google's strongest model, four weeks after Argon. Released first to cyber defenders through the Fairwind Program, then to developers, enterprises and consumers on 10 November at Argon's introductory price.",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-is-now-available/",
       "model": {
         "openWeights": false
       }
@@ -758,7 +758,7 @@
       "title": "Gemini 4 Neon",
       "kind": "model",
       "weight": 1,
-      "summary": "Fills the middle of the Gemini 4 line between Carbon at the top and the fast Hydrogen, completing a three-tier family that mirrors OpenAI's and Anthropic's.",
+      "summary": "The middle of the Gemini 4 line, between Carbon at the top and the fast Hydrogen.",
       "source": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
       "model": {
         "openWeights": false
@@ -859,8 +859,8 @@
       "title": "Muse Wonder",
       "kind": "model",
       "weight": 2,
-      "summary": "Meta's first frontier model since the Superintelligence Labs rebuild, eighteen months after Llama 4. Meta's own tests put Wonder Full level with Fable 5.1 and GPT-6 Astra; unlike Llama, the weights stay closed.",
-      "source": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder",
+      "summary": "The first frontier models from Meta's rebuilt AI organisation, eighteen months after Llama 4. Wonder is on the Meta Model API and Muse Code; the larger Wonder Full is for Muse Code subscribers.",
+      "source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
       "model": {
         "openWeights": false
       }
@@ -923,12 +923,12 @@
       "title": "Mistral Large 4 open weights",
       "kind": "model",
       "weight": 2,
-      "summary": "A one-trillion-parameter mixture of experts with about 52bn active, released as downloadable weights three weeks after an API preview. The strongest Western open-weight model, though Chinese labs still lead the open field.",
+      "summary": "A one-trillion-parameter natively multimodal model, released as downloadable weights after a three-week API preview. Mistral calls it the best open-weight model for coding.",
       "source": "https://mistral.ai/news/mistral-large-4-oss/",
       "model": {
         "modality": [
           "text",
-          "image"
+          "vision"
         ],
         "openWeights": true
       }
